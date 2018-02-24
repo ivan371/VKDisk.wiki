@@ -1,1 +1,3 @@
-Welcome to the VKDisk wiki!
+# Админка
+**login:** vkdisk
+**password:** vkdiskvkdisk
