@@ -14,6 +14,7 @@
 `GRANT ALL PRIVILEGES ON DATABASE vkdisk TO vkdisk;`
 
 Далее заполняем django.conf в корне проекта. (в качестве ключа SECRET я написал просто lll).
+
 Чтобы проверить, что всё работает, выполняем
 `./manage.py dbshell`
 Если запустился постгресс, то мы успешны.
