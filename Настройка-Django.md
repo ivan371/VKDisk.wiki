@@ -1,6 +1,6 @@
 ## Виртуальное окружение
 В папке env у нас лежит python 3.5 с установленной django'й 2.0.2 (см. requirements.txt).
-## Настройка БД
+## Настройка БД (для пользователей postgres)
 После установки postgres, выполняем следующие команды:
 
 `sudo -u postgres psql`
@@ -13,7 +13,9 @@
 
 `GRANT ALL PRIVILEGES ON DATABASE vkdisk TO vkdisk;`
 
-Далее заполняем django.conf в корне проекта. (в качестве ключа SECRET я написал просто lll).
+Далее заполняем django.conf (пример конфига лежит в django.example.conf) в корне проекта. (в качестве ключа SECRET я написал просто lll).
+
+Так же заполняем DB_URL в django.conf. Пример урла лежит в https://github.com/kennethreitz/dj-database-url (для разных БД). Порт для postgres - 5432, для MySQL - 3306. 
 
 Чтобы проверить, что всё работает, выполняем
 `./manage.py dbshell`
