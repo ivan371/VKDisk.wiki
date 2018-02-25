@@ -1,0 +1,11 @@
+## Краткое описание
+В настройках (application/settings.py) лежат настройки =)
+
+В урлах (application/urls.py) урл для авторизации (social_django.urls)
+
+## Настройка
+Идём в наш django.conf. В качестве _**KEY**_ указываем 6385626, в качестве _**SECRET**_ указываем 5ROuIAXIZFxbnJlwIFhl.
+
+url для django template `{% url 'social:begin' 'vk-oauth2' %}`
+## Полезные ссылки
+1. http://python-social-auth.readthedocs.io/en/latest/
