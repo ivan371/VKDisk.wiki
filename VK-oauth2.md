@@ -11,3 +11,4 @@ url для django template `{% url 'social:begin' 'vk-oauth2' %}`
 1. http://python-social-auth.readthedocs.io/en/latest/
 2. https://github.com/python-social-auth/social-docs/blob/master/docs/backends/vk.rst
 3. https://vk.com/dev/permissions
+4. https://stackoverflow.com/questions/48499606/standalone-applications-should-use-blank-html-as-redirect-uri-to-access-messages
