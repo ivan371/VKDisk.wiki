@@ -9,3 +9,5 @@
 url для django template `{% url 'social:begin' 'vk-oauth2' %}`
 ## Полезные ссылки
 1. http://python-social-auth.readthedocs.io/en/latest/
+2. https://github.com/python-social-auth/social-docs/blob/master/docs/backends/vk.rst
+3. https://vk.com/dev/permissions
