@@ -1,10 +1,10 @@
 ## Folders
 
-_List of folders_
+### List of folders
 
 **GET`/api/v1/folder/`**
 
-_List of folders in particular folder_ 
+### List of folders in particular folder
 
 **GET`/api/v1/folder/?folder=id_folder`**
 
