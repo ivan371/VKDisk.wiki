@@ -1,41 +1,50 @@
 ## Folders
 
 _List of folders_
+
 **GET`/api/v1/folder/`**
 
 _List of folders in particular folder_ 
+
 **GET`/api/v1/folder/?folder=id_folder`**
 
 _List of chats_
+
 **GET`/api/v1/folder/?type=chat`**
 
-### List of source documents
+_List of source documents_
+
 **GET`/api/v1/folder/?type=root`**
 
-### Create new folder
+_Create new folder_
+
 **POST`/api/v1/folder/?folder=id_folder`**
 
 _BODY: {title: "title"}_
 
-### Replace folders to folder
+_Replace folders to folder_
+
 **POST`/api/v1/folder/?folder=id_folder&&bulk_update`**
 
 _BODY: {folders: [1, 2, 3]}_
 
-### Copy folders to folder
+_Copy folders to folder_
+
 **POST`/api/v1/folder/?folder=id_folder&&bulk_create`**
 
 _BODY: {folders: [1, 2, 3]}_
 
 
-### Change folder name
+_Change folder name_
+
 **PUT`/api/v1/folder/id_folder/`**
 
 _BODY: {title: "title"}_
 
 ## Documents
 
-_ List of all documents
+_List of all documents_
+
 **GET`/api/v1/documents/`**
 
 _ List of all documents in particular folder
