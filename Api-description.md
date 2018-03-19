@@ -47,32 +47,27 @@ _List of all documents_
 
 **GET`/api/v1/documents/`**
 
-_List of all documents in particular folder_
-
+_ List of all documents in particular folder
 **GET`/api/v1/documents/?folder=id_folder`**
 
-_Replace one document_
-
+_ Replace one document
 **POST`/api/v1/documents/?root`**
 
 We copy the document to new folder
 
 _BODY: {folder: "folder"}_
 
-_Replace some documents to the folder_
-
+_ Replace some documents to the folder
 **POST`/api/v1/documents/?folder=id_folder&&bulk_update`**
 
 _BODY: {docs: [1, 2, 3]}_
 
-_Copy some documents to the folder_
-
+_ Copy some documents to the folder
 **POST`/api/v1/documents/?folder=id_folder&&bulk_create`**
 
 _BODY: {docs: [1, 2, 3]}_
 
-_Change document name_
-
+_ Change document name
 **PUT`/api/v1/documents/id_docs/`**
 
 _BODY: {title: "title"}_
