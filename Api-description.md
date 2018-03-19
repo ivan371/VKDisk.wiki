@@ -63,3 +63,8 @@ _BODY: {docs: [1, 2, 3]}_
 
 _BODY: {title: "title"}_
 
+## Paggination
+
+For paggination you need to get the particular page. For example
+
+**GET`/api/v1/folder/?type=root&&page=2`**
