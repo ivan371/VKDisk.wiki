@@ -2,7 +2,7 @@
 
 ### List of folders
 
-GET `/api/v1/folder/`
+**GET** `/api/v1/folder/`
 
 ### List of folders in particular folder
 
