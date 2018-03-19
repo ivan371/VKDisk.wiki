@@ -1,4 +1,4 @@
-## Installing packet managers
+## Installing package managers
 
 We use packet manager yarn (But you can install npm). 
 
