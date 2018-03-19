@@ -1,6 +1,6 @@
 ## Installing package managers
 
-We use packet manager yarn (But you can install npm). 
+We use package manager yarn (But you can install npm). 
 
 Previosly you need to install nodejs
 
