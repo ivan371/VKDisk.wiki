@@ -2,7 +2,7 @@
 
 We use package manager yarn (But you can install npm). 
 
-Previosly you need to install nodejs
+At the beggining you need to install nodejs
 
 This is the guide to install nodejs: https://github.com/creationix/nvm/blob/master/README.md#installation
 
