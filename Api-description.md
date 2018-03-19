@@ -1,12 +1,12 @@
 ## Folders
 
-_ List of folders_
+_List of folders_
 **GET`/api/v1/folder/`**
 
-_ List of folders in particular folder 
+_List of folders in particular folder_ 
 **GET`/api/v1/folder/?folder=id_folder`**
 
-_ List of chats
+_List of chats_
 **GET`/api/v1/folder/?type=chat`**
 
 ### List of source documents
