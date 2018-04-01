@@ -17,3 +17,9 @@
 `^api/v1/list?text=<Текст содержимого>`
 ## Поиск и по названию, и по содержимому
 `^api/v1/list?search=<Текст поиска>`
+
+# Работа с сервером elasticsearch
+## Проверка наличия индексов
+`curl 'http://localhost:9200/document/'`
+## Удаление индексов
+`curl -XDELETE 'http://localhost:9200/document/'`
