@@ -1,5 +1,5 @@
 # Установка сервера elasticsearch
-0. **Требование:** JDK >= 8.0 (OPENJDK только 8)
+0. **Требование:** JDK >= 8.0 (на всякий случай пропишите `export $JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/:$JAVA_HOME`)
 1. Скачайте [elasticsearch](https://www.elastic.co/downloads/past-releases/elasticsearch-6-1-0)
 2. Распакуйте и запустите скрипт `bin/elasticsearch` (**не как root**) в распаке.
 3. Дайте эластике раскрыть свой потенциал, затем проверьте, что потенциал действительно раскрыт при помощи `curl http://localhost:9200/`
