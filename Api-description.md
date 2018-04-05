@@ -1,16 +1,24 @@
 ## Folders
 
-### List of folders
+### List of all folders
 
-**GET** `/api/v1/folder/`
+**GET** `/api/v1/folders/`
+
+### List of folders without chat folders
+
+**GET** `/api/v1/folders/?root`
+
+### List of recursive route to folder
+
+**GET** `/api/v1/folders/folderId/?recursive`
 
 ### List of folders in particular folder
 
-**GET**`/api/v1/folder/?folder=id_folder`
+**GET**`/api/v1/folders/?folder=id_folder`
 
 ### List of chats
 
-**GET**`/api/v1/folder/?type=chat`
+**GET**`/api/v1/folders/?type=chat`
 
 ### List of source documents
 
