@@ -24,6 +24,10 @@
 
 **GET**`/api/v1/folder/?type=root`
 
+### Large list of source documents(by 1000 files)
+
+**GET**`/api/v1/folder/?type=large`
+
 ### Create new folder
 
 **POST**`/api/v1/folder/?folder=id_folder`
