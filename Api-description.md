@@ -20,14 +20,6 @@
 
 **GET**`/api/v1/folders/?type=chat`
 
-### List of source documents
-
-**GET**`/api/v1/folder/?type=root`
-
-### Large list of source documents(by 1000 files)
-
-**GET**`/api/v1/folder/?type=large`
-
 ### Create new folder
 
 **POST**`/api/v1/folder/?folder=id_folder`
@@ -54,6 +46,14 @@ _BODY: {folders: [1, 2, 3]}_
 _BODY: {title: "title"}_
 
 ## Documents
+
+### List of source documents
+
+**GET**`/api/v1/folder/?type=root`
+
+### Large list of source documents(by 1000 files)
+
+**GET**`/api/v1/folder/?type=large`
 
 ### List of all documents
 
