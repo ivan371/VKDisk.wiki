@@ -22,6 +22,12 @@
 `^api/v1/list?folder_type=<type папки>`
 ## Поиск и по названию, и по содержимому
 `^api/v1/list?search=<Текст поиска>`
+## Сортировка по дате создания (ascending)
+`^api/v1/list?ordering=<Поле сортировки (доступны только created, title, id (это id документа))>`
+## Сортировка по дате создания (descending)
+`^api/v1/list?ordering=-<Поле сортировки (доступны только created, title, id (это id документа))>`
+## Пример поиска в папке с сортировкой дате создания
+`^api/v1/list?folder_id=3432&ordering=created>`
 
 # Работа с сервером elasticsearch
 ## Проверка наличия индексов
