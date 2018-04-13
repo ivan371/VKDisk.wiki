@@ -27,7 +27,7 @@
 ## Сортировка по дате создания (descending)
 `^api/v1/list?ordering=-<Поле сортировки (доступны только created, title, id (это id документа))>`
 ## Пример поиска в папке с сортировкой дате создания
-`^api/v1/list?folder_id=3432&ordering=created>`
+`^api/v1/list?folder_id=3432&ordering=created`
 
 # Работа с сервером elasticsearch
 ## Проверка наличия индексов
